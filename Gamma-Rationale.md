@@ -33,13 +33,16 @@
     * Cannot separate shader invocation from shader implementation details
 
 * Goals: Make GLSL simple and let people build whatever abstractions they need
-  * Fast iteration, low startup cost
+  * Value add: Fast iteration, low startup cost
     * Remove coupling, incidental complexity
     * Enable ecosystem of a la carte libraries
-    * Make devs more productive, powerful 
-  * Use vanilla Clojure programming to create shaders  
-    * Composition, polymorphism, abstraction, namespaces, etc
-    * Metaprogram without the complexity of macros
+    * Make devs more productive, powerful
+  * Don't innovate in language design! 
+    * Don't want to design & implement binding, functions, etc
+    * Get it for free and better from existing language (Clojure)
+  * Get job done with Vanilla Clojure Programming (TM)
+    * No macros, no s-expressions
+    * Just data for core API 
   * Nongoals: 
     * Inventing a new language 
     * 3D graphics library 
