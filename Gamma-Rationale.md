@@ -5,6 +5,7 @@
     * Perf/quality tradeoffs are very complex
     * Correctness is highly subjective, application and context specific
     * Constantly evolving with algorithms, hardware, application categories
+    * Difficult to predict results without implementing design
   * Slow iteration 
     * Tight coupling everywhere
       * Changes tend to cascade 
