@@ -33,7 +33,9 @@
     * Cannot separate shader invocation from shader implementation details
 
 * Goals: Make GLSL simple and let people build whatever abstractions they need
-  * Value add: Fast iteration, low startup cost
+  * Let people insert abstractions that decouple the system 
+    * without opinion about what the abstractions should be 
+  * Value add: Faster iteration, lower startup cost
     * Remove coupling, incidental complexity
     * Enable ecosystem of a la carte libraries
     * Make devs more productive, powerful
