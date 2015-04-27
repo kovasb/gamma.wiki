@@ -1,0 +1,66 @@
+
+* GL programming is very expensive 
+  * Complex tradeoffs * Slow Iteration + Startup Cost
+  * Complex tradeoffs
+    * Perf/quality tradeoffs are very complex
+    * Correctness is highly subjective, application and context specific
+    * Constantly evolving with algorithms, hardware, application categories
+  * Slow iteration 
+    * Tight coupling everywhere
+      * Changes tend to cascade 
+      * Hard to develop, test functionality in isolation
+      * Hard to abstract, factor functionality
+  * Startup Cost
+    * Steep learning curve
+      * High degree of both essential and incidental complexity
+      * Lack of simple, clear, portable examples
+    * Lack of off-the-shelf building blocks
+      * Lots of frameworks, few libraries
+
+* Root cause: lack of composition and polymorphism in GLSL  
+  * Severe language restrictions:
+    * inputs and outputs limited to built-in types: primitives, vectors of primitives, matrices
+    * polymorphism limited to built in types 
+    * shader is a proceedure operating against global variables 
+    * no userland notion of modules, namespaces, imports
+  * Consequences:
+    * Cannot pass functions or function-equivalents (objects with methods, function pointers) into shaders
+    * Cannot pass composite data structures, let alone abstract data types
+    * Cannot in general split functionality between shaders/modules
+    * Cannot define operations in terms of interfaces 
+    * Cannot separate shader invocation from shader implementation details
+
+* Goals: Make GLSL simple and let people build whatever abstractions they need
+  * Fast iteration, low startup cost
+    * Remove coupling, incidental complexity
+    * Enable ecosystem of a la carte libraries
+    * Make devs more productive, powerful 
+  * Use vanilla Clojure programming to create shaders  
+    * Composition, polymorphism, abstraction, namespaces, etc
+    * Metaprogram without the complexity of macros
+  * Nongoals: 
+    * Inventing a new language 
+    * 3D graphics library 
+    * Addressing WebGL/OpenGL APIs beyond GLSL
+
+* Solution: Embedded DSL (EDSL)
+  * Use a host language (Clojure) to manipulate AST of domain language (GLSL)
+  * Pioneered by Conal Elliot; well-known in Haskell, ML
+  * Build the expression that semantically represents value to be computed 
+    * Expression has no binding forms
+    * Statements represented as expressions 
+    * Referentially transparent
+    * Recovers functional nature inherent in shaders
+  * Affordances 
+    * Constructor functions for AST 
+    * Pretty printing
+    * Escape hatches (TODO)
+  * Advantages 
+    * Trivial to use any Clojure programming patterns 
+    * Easy to reason about metaprogramming: pass AST frags as if they were values
+    * No macros necessary, ordinary defn's suffice 
+    * Other libs can programmatically reason about shader
+  * Disadvantages 
+    * Debugging is harder 
+    * Hard to get 100% coverage of GLSL
+    * Certain optimizations/hacks may be out of reach 
