@@ -4,9 +4,10 @@
   * Complex tradeoffs
     * Perf/quality tradeoffs are very complex
     * Correctness is highly subjective, application and context specific
+      * Difficult to predict results without implementing design
     * Constantly evolving with algorithms, hardware, application categories
-    * Difficult to predict results without implementing design
   * Slow iteration 
+    * Getting to solution requires experiments, iteration 
     * Tight coupling everywhere
       * Changes tend to cascade 
       * Hard to develop, test functionality in isolation
