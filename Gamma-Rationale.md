@@ -24,10 +24,10 @@
     * Cannot pass behavior (functions, function pointers, objects)
     * Cannot pass composite datastructures
   * Polymorphism limited to built-in types
-    * Interface between code blocks is concrete, low-level types 
-  * Everything is global 
-    * No namespaces -> no libraries
-    * Thwarts various forms of composition
+    * Interface between code blocks is concrete, low-level types
+  * Other factors 
+    * Inputs and outputs are global variables
+    * No namespaces  
 
 * Goals: Make GLSL simple and let people build whatever abstractions they need
   * Let people insert abstractions that decouple the system 
