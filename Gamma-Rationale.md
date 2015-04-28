@@ -26,7 +26,7 @@
     * Interface between code blocks is concrete, low-level types
   * Other factors 
     * Inputs and outputs are global variables
-    * No namespaces  
+    * No userland namespaces/packages/libraries  
 
 * Goals: Make GLSL simple and let people build whatever abstractions they need
   * Let people insert abstractions that decouple the system 
