@@ -22,6 +22,7 @@
   * Inputs and outputs limited to built-in types
     * Cannot pass behavior (functions, objects)
     * Cannot pass composite datastructures
+  * Inputs and outputs are global variables
   * Polymorphism based on concrete types
     * No interfaces, no inheritance 
   * No code sharing between shaders
