@@ -35,6 +35,7 @@
 * Goals: Make GLSL simple and let people build whatever abstractions they need
   * Let people insert abstractions that decouple the system 
     * without opinion about what the abstractions should be 
+      * contrast with dataflow, "shader graphs" 
   * Value add: Faster iteration, lower startup cost
     * Remove coupling, incidental complexity
     * Enable ecosystem of a la carte libraries
@@ -51,13 +52,18 @@
     * Addressing WebGL/OpenGL APIs beyond GLSL
 
 * Solution: Embedded DSL (EDSL)
-  * Use a host language (Clojure) to manipulate AST of domain language (GLSL)
   * Pioneered by Conal Elliot; well-known in Haskell, ML
-  * Build the expression that semantically represents value to be computed 
-    * Expression has no binding forms
-    * Statements represented as expressions 
-    * Referentially transparent
-    * Recovers functional nature inherent in shaders
+  * Use a host language (Clojure) to construct AST of domain language (GLSL)
+    * AST is a referentially expression
+      * No interaction between separate parts of the tree
+      * No bindings, declarations, definitions
+  * Compiler transforms AST to executable GLSL string
+    * Transform expressions into statements
+    * Common subexpression elimination
+  * User code constructs the AST
+    * Use functions, protocols, datastructures, whatever to build up AST
+    * Clojure abstractions stripped away as they execute and return AST
+      * Not transpiling Clojure into GLSL.   
   * Affordances 
     * Constructor functions for AST 
     * Pretty printing
