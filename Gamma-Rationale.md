@@ -18,15 +18,13 @@
     * Lack of off-the-shelf building blocks
       * Lots of frameworks, few libraries
 
-* Root cause: lack of composition and polymorphism in GLSL 
+* Root cause: crippled composition and polymorphism in GLSL 
   * Inputs and outputs limited to built-in types
     * Cannot pass behavior (functions, objects)
     * Cannot pass composite datastructures
-  * Polymorphism limited to built-in types
-    * Interface between code blocks is concrete, low-level types
-  * Other factors 
-    * Inputs and outputs are global variables
-    * No userland namespaces/packages/libraries  
+  * Polymorphism based on concrete types
+    * No interfaces, no inheritance 
+  * No code sharing between shaders
 
 * Goals: Make GLSL simple and let people build whatever abstractions they need
   * Let people insert abstractions that decouple the system 
@@ -69,6 +67,10 @@
     * Mitigates complexities of metaprogramming
     * Other libs can programmatically reason about shader
   * Disadvantages 
+    * Unfamiliar: need to stop writing normal GLSL
+    * Not an option from C/C++
     * Debugging is harder 
     * Hard to get 100% coverage of GLSL
     * Certain optimizations/hacks may be out of reach 
+
+
