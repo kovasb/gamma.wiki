@@ -1,10 +1,9 @@
 
 * GL programming is very expensive 
-  * Complex tradeoffs * Slow Iteration + Startup Cost
   * Complex tradeoffs
     * Perf/quality tradeoffs are very complex and evolving
     * Correctness is highly subjective, application and context specific
-    * Experimentation/iteration is essential
+    * Experimentation/iteration is essential, compounding the following....
   * Iteration very slow 
     * Programming model from the 1950's 
     * Tight coupling everywhere
