@@ -52,7 +52,7 @@
     * Addressing WebGL/OpenGL APIs beyond GLSL
 
 * Solution: Embedded DSL (EDSL)
-  * Pioneered by Conal Elliot; well-known in Haskell, ML
+  * Well-known in Haskell, ML. Early implementation for GLSL by Conal Elliot
   * Use a host language (Clojure) to construct AST of domain language (GLSL)
     * AST is a referentially expression
       * No interaction between separate parts of the tree
