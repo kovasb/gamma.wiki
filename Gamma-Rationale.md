@@ -20,7 +20,7 @@
 
 * Root cause: lack of composition and polymorphism in GLSL 
   * Inputs and outputs limited to built-in types
-    * Cannot pass behavior (functions, function pointers, objects)
+    * Cannot pass behavior (functions, objects)
     * Cannot pass composite datastructures
   * Polymorphism limited to built-in types
     * Interface between code blocks is concrete, low-level types
