@@ -7,6 +7,7 @@
   * Iteration very slow 
     * Programming model from the 1950's 
     * Tight coupling everywhere
+      * Brittle monoliths the norm
       * Changes tend to cascade 
       * Hard to develop, test functionality in isolation
       * Hard to abstract, factor functionality
