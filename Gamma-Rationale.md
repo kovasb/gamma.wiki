@@ -57,7 +57,7 @@
     * AST is a referentially expression
       * No interaction between separate parts of the tree
       * No bindings, declarations, definitions
-  * Compiler transforms AST to executable GLSL string
+  * Compiler transforms AST to executable GLSL program string
     * Transform expressions into statements
     * Common subexpression elimination
   * User code constructs the AST
