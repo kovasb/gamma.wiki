@@ -69,9 +69,8 @@
     * Pretty printing
     * Escape hatches (TODO)
   * Advantages 
-    * Trivial to use any Clojure programming patterns 
-    * Easy to reason about metaprogramming: pass AST frags as if they were values
-    * No macros necessary, ordinary defn's suffice 
+    * Vanilla Clojure Programming (TM) 
+    * Mitigates complexities of metaprogramming
     * Other libs can programmatically reason about shader
   * Disadvantages 
     * Debugging is harder 
