@@ -14,8 +14,8 @@
       * Hard to abstract, factor functionality
   * Startup Cost
     * Steep learning curve
-      * High degree of both essential and incidental complexity
-      * Lack of simple, clear, portable examples
+      * Order-of-magnitude worse than typical library 
+      * High level of both incidental and essential complexity
     * Lack of off-the-shelf building blocks
       * Lots of frameworks, few libraries
 
