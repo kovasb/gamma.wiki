@@ -19,18 +19,15 @@
     * Lack of off-the-shelf building blocks
       * Lots of frameworks, few libraries
 
-* Root cause: lack of composition and polymorphism in GLSL  
-  * Severe language restrictions:
-    * inputs and outputs limited to built-in types: primitives, vectors of primitives, matrices
-    * polymorphism limited to built in types 
-    * shader is a proceedure operating against global variables 
-    * no userland notion of modules, namespaces, imports
-  * Consequences:
-    * Cannot pass functions or function-equivalents (objects with methods, function pointers) into shaders
-    * Cannot pass composite data structures, let alone abstract data types
-    * Cannot in general split functionality between shaders/modules
-    * Cannot define operations in terms of interfaces 
-    * Cannot separate shader invocation from shader implementation details
+* Root cause: lack of composition and polymorphism in GLSL 
+  * Inputs and outputs limited to built-in types
+    * Cannot pass behavior (functions, function pointers, objects)
+    * Cannot pass composite datastructures
+  * Polymorphism limited to built-in types
+    * Interface between code blocks is concrete, low-level types 
+  * Everything is global 
+    * No namespaces -> no libraries
+    * Thwarts various forms of composition
 
 * Goals: Make GLSL simple and let people build whatever abstractions they need
   * Let people insert abstractions that decouple the system 
