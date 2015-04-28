@@ -2,12 +2,11 @@
 * GL programming is very expensive 
   * Complex tradeoffs * Slow Iteration + Startup Cost
   * Complex tradeoffs
-    * Perf/quality tradeoffs are very complex
+    * Perf/quality tradeoffs are very complex and evolving
     * Correctness is highly subjective, application and context specific
-      * Difficult to predict results without implementing design
-    * Constantly evolving with algorithms, hardware, application categories
-  * Slow iteration 
-    * Getting to solution requires experiments, iteration 
+    * Experimentation/iteration is essential
+  * Iteration very slow 
+    * Programming model from the 1950's 
     * Tight coupling everywhere
       * Changes tend to cascade 
       * Hard to develop, test functionality in isolation
