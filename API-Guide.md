@@ -1,4 +1,4 @@
- ##### GLSL represented as Clojure maps. Generate maps with constructor functions.  
+##### GLSL represented as Clojure maps. Generate maps with constructor functions.  
 
 The GLSL AST is represented as Clojure maps with certain keys. 
 
