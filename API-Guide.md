@@ -1,4 +1,4 @@
-# API
+# API Guide
 
 Gamma lets you do two main things:
 - Construct a GLSL AST as clojure data
