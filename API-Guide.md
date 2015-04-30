@@ -1,14 +1,4 @@
-Gamma lets you do two main things:
-- Construct a GLSL AST as clojure data
-  - require gamma.api    
-- Compile it to a GLSL program string 
-  - require gamma.program 
-
-There are also namespaces for AST pretty printing (gamma.print) and tooling (gamma.tools). 
-
-## Constructing GLSL 
-
-##### GLSL represented as Clojure maps. Generate maps with constructor functions.  
+ ##### GLSL represented as Clojure maps. Generate maps with constructor functions.  
 
 The GLSL AST is represented as Clojure maps with certain keys. 
 
@@ -161,5 +151,3 @@ Using Clojurescript, it is trivial to unroll loops ourselves:
 ``` 
 
 A third party is free to develop a general-purpose library to cover common iteration pattens. 
-
-## Compiling to GLSL program strings
