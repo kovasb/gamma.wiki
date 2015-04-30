@@ -92,7 +92,7 @@ Constructor functions typecheck their arguments and infer their own types:
 ```clojure
 (:type (g/sin 1.0))
 => :float
-(:type (g/sin (g/vec3 0.0 0.0 1.0))
+(:type (g/sin (g/vec3 0.0 0.0 1.0)))
 => :vec3
 ```
 
@@ -112,7 +112,7 @@ We can create AST, put in in some datastructure, and write logic to flow it to a
 
 ```clojure
 ;; create some AST fragments and hang on to them
-(def x {:partA (g/sin 1) :partB (g/cos a)})
+(def x {:partA (g/sin 1) :partB (g/cos 1)})
 ;; get AST fragments and put them where we want
 (g/clamp (:partA x) 0 (:partB x))
 ```
