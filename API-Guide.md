@@ -81,7 +81,7 @@ To reuse an expression in multiple places, use let, or any other binding form:
   (g/sin (g/attribute "a_Attr" :float)))
 ```
 
-Gamma's compiler will ensure that the (g/length ...) expression will only be evaluated once. This frees you from having to think about intermediary variables within the AST and their impact on performance. 
+Gamma's compiler will ensure that the (g/sin (g/attribute "a_Attr" :float)) expression will only be evaluated once. This frees you from having to think about intermediary variables within the AST and their impact on performance. 
 
 In general, Gamma disallows use of binding forms within the AST. This is because the Gamma AST needs an important property: referential transparency. This property is what allows easy metaprogramming and full use of Clojurescript's facilities. 
 
