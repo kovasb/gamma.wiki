@@ -83,7 +83,7 @@ To reuse an expression in multiple places, use let, or any other binding form:
 
 Gamma's compiler will ensure that the (g/sin (g/attribute "a_Attr" :float)) expression will only be evaluated once. This frees you from having to think about intermediary variables within the AST and their impact on performance. 
 
-In general, Gamma disallows use of GLSL AST's binding forms. You never directly create assignments in GLSL yourself; use Clojure's binding to feed values where needed, and the compiler will insert an assignment to eliminate duplication. them. This restriction buys us an important property: referential transparency. This property is what allows easy metaprogramming and full use of Clojurescript's facilities. 
+In general, Gamma disallows use of GLSL AST's binding forms. You never directly create assignments in GLSL yourself; use Clojure's binding to feed values where needed, and the compiler will insert an assignment to eliminate duplication. This restriction buys us an important property: referential transparency. This property is what allows easy metaprogramming and full use of Clojurescript's facilities. 
 
 ##### Types are checked and inferred by constructor functions
 
