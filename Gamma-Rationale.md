@@ -51,7 +51,7 @@ Gamma plays a different game. It simplifies GLSL itself, so that building abstra
     * Addressing WebGL/OpenGL APIs beyond GLSL
 
 * Solution: Embedded DSL (EDSL)
-  * Well-known in Haskell, ML. Early EDSL for shaders by Conal Elliot
+  * Well-known in Haskell, ML. Early EDSL for shaders by Conal Elliot, proven for WebGL by Carlos Scheidegger
   * Use a host language (Clojure) to construct AST of domain language (GLSL)
     * AST is a referentially expression
       * No interaction between separate parts of the tree
