@@ -36,10 +36,9 @@ Gamma plays a different game. It simplifies GLSL itself, so that building abstra
   * Let people insert abstractions that decouple the system 
     * without opinion about what the abstractions should be 
       * contrast with dataflow, "shader graphs" 
-  * Value add: Faster iteration, lower startup cost
+  * Win: Faster iteration, lower startup cost
     * Remove coupling, incidental complexity
     * Enable ecosystem of a la carte libraries
-    * Make devs more productive, powerful
   * Don't innovate in language design! 
     * Don't want to design & implement binding, functions, etc
     * Get it for free and better from existing language (Clojure)
