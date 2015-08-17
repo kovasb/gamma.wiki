@@ -44,15 +44,29 @@ Building the AST is just a matter of composing constructor functions, resulting 
 
 ```clojure
 (g/clamp (g/sin 1.0) 0.25 0.5)
-=> {:tag :term, :head :clamp, 
-      :body (
-        {:tag :term, :head :sin, 
-          :body ({:tag :term, :head :literal, :value 1, :type :float, :id {:tag :id, :id 3}}), 
-                    :id {:tag :id, :id 2}, :type :float} 
-                  {:tag :term, :head :literal, :value 0.25, :type :float, 
-                    :id {:tag :id, :id 5}} 
-        {:tag :term, :head :literal, :value 0.5, :type :float, :id {:tag :id, :id 6}}), 
-          :id {:tag :id, :id 4}, :type :float}
+=> {:tag :term, 
+    :head :clamp, 
+    :body ({:tag :term, 
+            :head :sin, 
+            :body ({:tag :term, 
+                    :head :literal, 
+                    :value 1, 
+                    :type :float, 
+                    :id {:tag :id, :id 3}}), 
+            :id {:tag :id, :id 2}, 
+            :type :float} 
+           {:tag :term, 
+            :head :literal, 
+            :value 0.25, 
+            :type :float, 
+            :id {:tag :id, :id 5}} 
+           {:tag :term, 
+            :head :literal, 
+            :value 0.5, 
+            :type :float, 
+            :id {:tag :id, :id 6}}), 
+    :id {:tag :id, :id 4}, 
+    :type :float}
 ```
 
 To refer to a input variable with the AST, simply create it and pass it to an AST constuctor: 
